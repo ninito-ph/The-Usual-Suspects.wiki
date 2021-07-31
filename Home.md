@@ -3,7 +3,7 @@ Welcome to the The Usual Suspects wiki! Here you'll find documentation and usage
 ### Editor Tools
 Tools that enhance editor functionality in some manner.
 * [Show If Attribute](https://github.com/ninito-ph/The-Usual-Suspects/wiki/Show-If-Attribute)
-* Require Interface Attribute
+* [Require Interface Attribute](https://github.com/ninito-ph/The-Usual-Suspects/wiki/Require-Interface-Attribute)
 * Readonly Attribute
 * Show If Attribute
 * Serialized Dictionary
