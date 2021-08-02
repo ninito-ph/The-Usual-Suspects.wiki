@@ -6,7 +6,7 @@ Tools that enhance editor functionality in some manner.
 * [Require Interface Attribute](https://github.com/ninito-ph/The-Usual-Suspects/wiki/Require-Interface-Attribute)
 * [Read Only Field Attribute](https://github.com/ninito-ph/The-Usual-Suspects/wiki/Read-Only-Field)
 * [Require Field Attribute](https://github.com/ninito-ph/The-Usual-Suspects/wiki/Require-Field-Attribute)
-* Serialized Dictionary
+* [Serialized Dictionary](https://github.com/ninito-ph/The-Usual-Suspects/wiki/Serialized-Dictionary)
 * Flexible Grid Layout
 
 ### Frameworks
