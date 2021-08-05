@@ -8,7 +8,7 @@ Tools that enhance editor functionality in some manner.
 * [Require Field Attribute](https://github.com/ninito-ph/The-Usual-Suspects/wiki/Require-Field-Attribute)
 * [Min Max Slider Field Attribute](https://github.com/ninito-ph/The-Usual-Suspects/wiki/Min-Max-Slider-Attribute)
 * [Serialized Dictionary](https://github.com/ninito-ph/The-Usual-Suspects/wiki/Serialized-Dictionary)
-* [Flexible Grid Layout](https://github.com/ninito-ph/The-Usual-Suspects/wiki/Flexible-Grid-Layout)
+* [Flexible Layout Group](https://github.com/ninito-ph/The-Usual-Suspects/wiki/Flexible-Layout-Group)
 
 ### Frameworks
 Larger sets of functionality that can help build larger systems
