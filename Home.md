@@ -21,7 +21,7 @@ Larger sets of functionality that can help build larger systems
 
 ### Template and Base Classes
 Template classes that can be easily extended and modified
-* Audio Cue
+* [Audio Cue](https://github.com/ninito-ph/The-Usual-Suspects/wiki/Audio-Cue)
 * Data Grids
 * Singleton
 * Progress Bar
