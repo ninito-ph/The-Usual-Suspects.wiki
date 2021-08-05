@@ -6,7 +6,7 @@ Tools that enhance editor functionality in some manner.
 * [Require Interface Attribute](https://github.com/ninito-ph/The-Usual-Suspects/wiki/Require-Interface-Attribute)
 * [Read Only Field Attribute](https://github.com/ninito-ph/The-Usual-Suspects/wiki/Read-Only-Field)
 * [Require Field Attribute](https://github.com/ninito-ph/The-Usual-Suspects/wiki/Require-Field-Attribute)
-* [Min Max Slider Field Attribute(https://github.com/ninito-ph/The-Usual-Suspects/wiki/Min-Max-Slider-Attribute)
+* [Min Max Slider Field Attribute](https://github.com/ninito-ph/The-Usual-Suspects/wiki/Min-Max-Slider-Attribute)
 * [Serialized Dictionary](https://github.com/ninito-ph/The-Usual-Suspects/wiki/Serialized-Dictionary)
 * [Flexible Grid Layout](https://github.com/ninito-ph/The-Usual-Suspects/wiki/Flexible-Grid-Layout)
 
