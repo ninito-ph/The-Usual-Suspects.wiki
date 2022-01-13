@@ -34,4 +34,4 @@ Useful utilities and extensions to solve common problems
 * Mouse Utilities
 * Rect Transform Utilities
 * Parallax Effect Utility
-* Camera Utility
+* [Camera Utilities](https://github.com/ninito-ph/The-Usual-Suspects/wiki/Camera-Utilities)
