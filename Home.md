@@ -30,7 +30,7 @@ Template classes that can be easily extended and modified
 
 ### Utilities and Extensions
 Useful utilities and extensions to solve common problems
-* ScriptableObject Extensions
+* [ScriptableObject Extensions](https://github.com/ninito-ph/The-Usual-Suspects/wiki/ScriptableObject-Extensions)
 * Mouse Utilities
 * Rect Transform Utilities
 * Parallax Effect Utility
